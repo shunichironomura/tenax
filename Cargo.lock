@@ -348,9 +348,9 @@ dependencies = [
 
 [[package]]
 name = "graphcal-model-client"
-version = "0.0.1-alpha.45"
+version = "0.0.1-alpha.47"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "762605abe2e64f1e9e015e761ed1052d30e536cb13c9d74ff9da73e3b8141dd1"
+checksum = "f25c8655a024e0c7efaef2c3e6315041c8781713239b5dbf21ece49174c72fa9"
 dependencies = [
  "arrow-ipc",
  "arrow-schema",
@@ -361,9 +361,9 @@ dependencies = [
 
 [[package]]
 name = "graphcal-model-protocol"
-version = "0.0.1-alpha.45"
+version = "0.0.1-alpha.47"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d7850df2471aea8ada2a2e039d109ad51bc8d105c427ea4ade80c25db26f0294"
+checksum = "e4b9f2d6347c49f997b45fc38696190578d7a0af0841a33e6ac98e72b6305669"
 dependencies = [
  "arrow-array",
  "arrow-schema",
